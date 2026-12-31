@@ -89,7 +89,7 @@ BiteStreet brings together frontend development, server-side programming, databa
 
 **Abdullah**
 
-- GitHub: [Add GitHub Profile URL](https://github.com/Abdullah-dev0555)
+- GitHub: [Abdullah Arain](https://github.com/Abdullah-dev0555)
 
 ---
 
