@@ -1,18 +1,18 @@
-# 🔥 FireBun — Fast Food Website
+# 🍔 BiteStreet — Restaurant Website
 
-FireBun is a responsive fast-food website designed to provide a smooth and convenient food-ordering experience. It features an interactive food menu, categorized food items, shopping cart functionality, and an ordering system, along with user authentication and an administrative panel for managing the website.
+BiteStreet is a responsive restaurant website designed to provide a smooth and convenient online food browsing experience. It features an interactive food menu, categorized food items, shopping cart functionality, and an ordering system, along with user authentication and an administrative panel for managing restaurant operations.
 
 ## ✨ Features
 
 - **Responsive Design** — Optimized for desktop, tablet, and mobile devices.
-- **Food Menu** — Browse available food items through an organized menu.
-- **Food Categories** — Explore food items by category.
+- **Food Menu** — Browse available food items through an organized restaurant menu.
+- **Food Categories** — Explore different food items by category.
 - **Shopping Cart** — Add food items to the cart before ordering.
 - **Online Ordering** — Place food orders through the website.
 - **User Authentication** — Login and registration functionality.
-- **Admin Panel** — Administrative interface for managing website operations.
+- **Admin Panel** — Administrative interface for managing restaurant operations.
 - **Database Integration** — MySQL database integration for storing and retrieving application data.
-- **Contact Page** — A dedicated page for contact information and inquiries.
+- **Contact Page** — A dedicated page for restaurant contact information and customer inquiries.
 
 ## 🛠️ Technologies Used
 
@@ -26,7 +26,7 @@ FireBun is a responsive fast-food website designed to provide a smooth and conve
 
 ## 🚀 Getting Started
 
-Follow these steps to run FireBun locally.
+Follow these steps to run BiteStreet locally.
 
 ### Prerequisites
 
@@ -39,7 +39,7 @@ Follow these steps to run FireBun locally.
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/alimustafa-dev99/Fast-Food-Site.git
+git clone YOUR_REPOSITORY_URL
 ```
 
 **2. Move the project into your web server directory**
@@ -56,8 +56,8 @@ Open the XAMPP Control Panel and start both services.
 
 **4. Configure the database**
 
-- Open phpMyAdmin at `http://localhost/phpmyadmin/`.
-- Create a MySQL database for FireBun.
+- Open phpMyAdmin at [http://localhost/phpmyadmin/](http://localhost/phpmyadmin/).
+- Create a MySQL database for BiteStreet.
 - Import the project's SQL file if one is included in the repository.
 - Update the database connection settings in the PHP configuration file to match your local environment.
 
@@ -68,31 +68,31 @@ Open the XAMPP Control Panel and start both services.
 Open your browser and visit:
 
 ```text
-http://localhost/Fast-Food-Site/
+http://localhost/BiteStreet/
 ```
-
 
 ## 🔮 Future Improvements
 
 Potential enhancements for future versions include:
 
 - Online payment gateway integration.
-- Improved form validation and user feedback.
+- Improved form validation and customer feedback.
 - Enhanced order and inventory management.
 - Additional accessibility and usability improvements.
+- Improved restaurant menu and food item management.
 
 ## 🎯 Project Goals
 
-FireBun brings together frontend development, server-side programming, database integration, and practical web application functionality in one project.
+BiteStreet brings together frontend development, server-side programming, database integration, and practical restaurant website functionality in one project. The goal is to create a user-friendly platform where customers can explore food items and conveniently place orders online.
 
 ## 👨‍💻 Author
 
-**Ali Mustafa**
+**Abdullah**
 
-- GitHub: [@alimustafa-dev99](https://github.com/alimustafa-dev99)
+- GitHub: [Add GitHub Profile URL](https://github.com/Abdullah-dev0555)
 
 ---
 
 If you find this project interesting, feel free to explore the repository and share your feedback.
 
-**Made with 🔥 for food lovers.**
+**Made with ❤️ for food lovers.** 🍔
